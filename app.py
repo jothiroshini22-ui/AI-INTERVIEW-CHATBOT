@@ -143,7 +143,7 @@ if not st.session_state.roshini_intro_played:
         <div class="roshini-petal rp6">🌷</div>
 
         <div class="roshini-center">
-            <div class="roshini-title">WELCOME<br>ROSHINI"S TECH WORLD</div>
+            <div class="roshini-title">WELCOME<br>ROSHINI'S TECH WORLD</div>
             <div class="roshini-subtitle">A LITTLE WORLD BLOOMING WITH BEAUTY</div>
             <div class="roshini-heart">♥</div>
         </div>
@@ -304,7 +304,7 @@ hr {
 """, unsafe_allow_html=True)
 
 with st.sidebar:
-    st.markdown("<h1 style='text-align:center'> 🌸 ROSHINI A</h1>", unsafe_allow_html=True)
+    st.markdown("<h1 style='text-align:center'> 🌸 ROSHINI </h1>", unsafe_allow_html=True)
     st.markdown("<p style='text-align:center;color:#ff8fbd'>PROFILE SPACE</p>", unsafe_allow_html=True)
     st.markdown("---")
 
