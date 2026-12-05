@@ -143,7 +143,7 @@ if not st.session_state.roshini_intro_played:
         <div class="roshini-petal rp6">🌷</div>
 
         <div class="roshini-center">
-            <div class="roshini-title">WELCOME<br>ROSHINI A</div>
+            <div class="roshini-title">WELCOME<br>ROSHINI"S TECH WORLD</div>
             <div class="roshini-subtitle">A LITTLE WORLD BLOOMING WITH BEAUTY</div>
             <div class="roshini-heart">♥</div>
         </div>
